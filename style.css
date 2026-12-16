@@ -291,3 +291,97 @@ input:focus {
   }
 
 }
+
+/* =====================================
+   WOLF TV - CINEMATIC HERO UPGRADE
+   ===================================== */
+
+.hero {
+  min-height: 540px;
+  padding: 90px 7%;
+
+  display: flex;
+  align-items: center;
+
+  position: relative;
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(8, 11, 18, 0.98) 0%,
+      rgba(8, 11, 18, 0.75) 45%,
+      rgba(8, 11, 18, 0.15) 100%
+    ),
+    linear-gradient(
+      0deg,
+      #080b12 0%,
+      transparent 45%
+    ),
+    url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba")
+    center 45% / cover no-repeat;
+
+  border-bottom: 1px solid #253246;
+}
+
+.hero-content {
+  max-width: 650px;
+  position: relative;
+  z-index: 2;
+}
+
+.hero small {
+  color: #df2949;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 5px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 5vw, 65px);
+  line-height: 1.08;
+  font-weight: 900;
+  margin: 22px 0;
+}
+
+.hero p {
+  max-width: 520px;
+  color: #d0d5dd;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+
+.hero button {
+  padding: 14px 27px;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: 0.25s;
+}
+
+.hero button:hover {
+  background: #f04461;
+  transform: scale(1.04);
+}
+
+/* MOBILE HERO DESIGN */
+
+@media (max-width: 700px) {
+
+  .hero {
+    min-height: 440px;
+    padding: 65px 6%;
+
+    background-position: center;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+
+}
+
