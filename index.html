@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WOLF TV | Discover Your Next Favourite</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#080b12;color:#fff;
+ font-family:Arial,sans-serif;
+}
+header{
+ height:70px;padding:0 5%;display:flex;
+ align-items:center;justify-content:space-between;
+ background:#101722;border-bottom:1px solid #263142;
+ position:sticky;top:0;
+}
+.logo{font-size:25px;font-weight:900;letter-spacing:2px}
+.logo span{color:#df2949}
+nav{display:flex;gap:22px}
+nav a{color:#bbc3ce;text-decoration:none;font-size:13px}
+nav a:hover{color:#df2949}
+.hero{
+ min-height:420px;padding:90px 7%;
+ display:flex;align-items:center;
+ background:linear-gradient(90deg,#080b12,#080b12bb),
+ linear-gradient(135deg,#18263a,#401526);
+}
+.hero-content{max-width:600px}
+.hero small{color:#ed637d;letter-spacing:4px}
+.hero h1{font-size:48px;margin:20px 0}
+.hero p{color:#b5bfcc;line-height:1.7}
+button{
+ background:#df2949;color:white;border:0;
+ padding:13px 22px;border-radius:5px;
+ cursor:pointer;font-weight:bold;
+}
+main{padding:30px 5%}
+.section{margin:35px 0}
+.section h2{font-size:21px}
+.grid{
+ display:grid;grid-template-columns:repeat(5,1fr);
+ gap:15px;
+}
+.card{
+ background:#111a27;border:1px solid #253246;
+ border-radius:7px;padding:25px 12px;
+ text-align:center;
+}
+.card span{font-size:27px}
+.card h3{font-size:13px}
+.card p{font-size:11px;color:#9daaba}
+.services{
+ display:grid;grid-template-columns:repeat(4,1fr);
+ gap:12px;
+}
+.service{
+ background:#151f2e;padding:18px;
+ border:1px solid #29374a;border-radius:6px;
+ text-align:center;font-weight:bold;
+}
+footer{text-align:center;padding:30px;color:#8d9aaa}
+@media(max-width:700px){
+ nav{display:none}
+ .hero h1{font-size:35px}
+ .grid{grid-template-columns:repeat(2,1fr)}
+ .services{grid-template-columns:repeat(2,1fr)}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">◈ WOLF<span>TV</span></div>
+ <nav>
+  <a href="#">Home</a>
+  <a href="#movies">Movies</a>
+  <a href="#series">Series</a>
+  <a href="#services">Services</a>
+ </nav>
+</header>
+
+<section class="hero">
+ <div class="hero-content">
+  <small>WELCOME TO WOLF TV</small>
+  <h1>YOUR NEXT<br><span style="color:#df2949">FAVOURITE STORY.</span></h1>
+  <p>Discover movies, explore series and find something amazing to watch. Your entertainment starts here.</p>
+  <button onclick="document.getElementById('movies').scrollIntoView({behavior:'smooth'})">
+   Explore Movies
+  </button>
+ </div>
+</section>
+
+<main>
+<section class="section" id="movies">
+ <h2>Trending Movies</h2>
+ <div class="grid" id="movieGrid">
+  <div class="card"><span>🎬</span><h3>Discover Movies</h3><p>Connect TMDB to load titles.</p></div>
+ </div>
+</section>
+
+<section class="section" id="series">
+ <h2>Popular Series</h2>
+ <div class="grid" id="seriesGrid">
+  <div class="card"><span>📺</span><h3>Discover Series</h3><p>Connect TMDB to load titles.</p></div>
+ </div>
+</section>
+
+<section class="section" id="services">
+ <h2>Streaming Services</h2>
+ <div class="services">
+  <div class="service">NETFLIX</div>
+  <div class="service">HBO MAX</div>
+  <div class="service">PRIME VIDEO</div>
+  <div class="service">DISNEY+</div>
+  <div class="service">PEACOCK</div>
+  <div class="service">APPLE TV</div>
+  <div class="service">PARAMOUNT+</div>
+  <div class="service">CRUNCHYROLL</div>
+ </div>
+</section>
+</main>
+
+<footer>◈ WOLF TV · YOUR CINEMA. YOUR WORLD.</footer>
+</body>
+</html>
