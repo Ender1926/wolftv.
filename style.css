@@ -1,548 +1,60 @@
-
-/* =================================
-   WOLF TV - MAIN DESIGN
-   ================================= */
-
-:root {
-  --background: #080b12;
-  --header: #101722;
-  --card: #111a27;
-  --red: #df2949;
-  --white: #ffffff;
-  --muted: #9daaba;
-  --border: #253246;
-}
-
-/* BASIC WEBSITE SETTINGS */
-
-* {
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  margin: 0;
-  background: var(--background);
-  color: var(--white);
-  font-family: Arial, sans-serif;
-}
-
-/* HEADER */
-
-header {
-  min-height: 70px;
-  padding: 0 5%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  background: var(--header);
-  border-bottom: 1px solid var(--border);
-  position: sticky;
-  top: 0;
-  z-index: 20;
-}
-
-.logo {
-  font-size: 25px;
-  font-weight: 900;
-  letter-spacing: 2px;
-}
-
-.logo span {
-  color: var(--red);
-}
-
-/* NAVIGATION */
-
-nav {
-  display: flex;
-  gap: 22px;
-}
-
-nav a {
-  color: #bbc3ce;
-  text-decoration: none;
-  font-size: 13px;
-  transition: color 0.2s;
-}
-
-nav a:hover {
-  color: var(--red);
-}
-
-/* HERO SECTION */
-
-.hero {
-  min-height: 420px;
-  padding: 80px 7%;
-  display: flex;
-  align-items: center;
-
-  background:
-    linear-gradient(
-      90deg,
-      #080b12,
-      #080b12bb
-    ),
-    linear-gradient(
-      135deg,
-      #18263a,
-      #401526
-    );
-}
-
-.hero-content {
-  max-width: 600px;
-}
-
-.hero small {
-  color: #ed637d;
-  letter-spacing: 4px;
-}
-
-.hero h1 {
-  font-size: 48px;
-  margin: 20px 0;
-}
-
-.hero p {
-  color: #b5bfcc;
-  line-height: 1.7;
-}
-
-/* BUTTONS */
-
-button {
-  background: var(--red);
-  color: white;
-  border: 0;
-  padding: 13px 22px;
-  border-radius: 5px;
-  cursor: pointer;
-  font-weight: bold;
-  transition: 0.2s;
-}
-
-button:hover {
-  background: #f13c5d;
-  transform: translateY(-2px);
-}
-
-/* MAIN CONTENT */
-
-main {
-  padding: 30px 5%;
-}
-
-.section {
-  margin: 35px 0;
-}
-
-.section h2 {
-  font-size: 21px;
-  margin-bottom: 20px;
-}
-
-/* MOVIE AND SERIES GRID */
-
-.grid {
-  display: grid;
-  grid-template-columns:
-    repeat(5, minmax(0, 1fr));
-  gap: 15px;
-}
-
-/* MOVIE CARDS */
-
-.card {
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  padding: 12px;
-  text-align: center;
-  transition: 0.25s;
-  overflow: hidden;
-}
-
-.card:hover {
-  transform: translateY(-5px);
-  border-color: var(--red);
-}
-
-.card img {
-  width: 100%;
-  border-radius: 5px;
-}
-
-.card h3 {
-  font-size: 14px;
-}
-
-.card p {
-  font-size: 11px;
-  color: var(--muted);
-}
-
-/* STREAMING SERVICES */
-
-.services {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 12px;
-}
-
-.service {
-  background: #151f2e;
-  padding: 18px;
-  border: 1px solid #29374a;
-  border-radius: 6px;
-  text-align: center;
-  font-weight: bold;
-  transition: 0.2s;
-}
-
-.service:hover {
-  border-color: var(--red);
-  background: #202c40;
-}
-
-/* FOOTER */
-
-footer {
-  text-align: center;
-  padding: 30px;
-  color: #8d9aaa;
-  border-top: 1px solid var(--border);
-}
-
-/* SEARCH */
-
-input {
-  background: #101722;
-  color: white;
-  border: 1px solid var(--border);
-  padding: 11px;
-  border-radius: 5px;
-}
-
-input:focus {
-  outline: 1px solid var(--red);
-}
-
-/* MOBILE DESIGN */
-
-@media (max-width: 700px) {
-
-  header {
-    padding: 12px 4%;
-    flex-wrap: wrap;
-  }
-
-  nav {
-    display: flex;
-    width: 100%;
-    gap: 15px;
-    overflow-x: auto;
-    padding: 12px 0;
-  }
-
-  .hero {
-    min-height: 350px;
-    padding: 50px 6%;
-  }
-
-  .hero h1 {
-    font-size: 35px;
-  }
-
-  main {
-    padding: 20px 4%;
-  }
-
-  .grid {
-    grid-template-columns:
-      repeat(2, minmax(0, 1fr));
-    gap: 12px;
-  }
-
-  .services {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-}
-
-/* SMALL PHONE SCREENS */
-
-@media (max-width: 380px) {
-
-  .logo {
-    font-size: 21px;
-  }
-
-  .hero h1 {
-    font-size: 29px;
-  }
-
-  nav {
-    gap: 11px;
-  }
-
-}
-
-/* =====================================
-   WOLF TV - CINEMATIC HERO UPGRADE
-   ===================================== */
-
-
-/* =====================================
-   WOLF TV - CINEMATIC NETFLIX HERO
-   ===================================== */
-
-.hero {
-    position: relative;
-    min-height: 620px;
-    padding: 100px 7%;
-    display: flex;
-    align-items: center;
-    overflow: hidden;
-    isolation: isolate;
-    background: #080b12;
-}
-
-/* CINEMATIC BACKGROUND IMAGE */
-
-
-/* =====================================
-   WOLF TV - PREMIUM NETFLIX HERO
-   ===================================== */
-
-.hero {
-    position: relative;
-    min-height: 620px;
-    padding: 100px 7%;
-    display: flex;
-    align-items: center;
-    overflow: hidden;
-    isolation: isolate;
-
-    background:
-        radial-gradient(
-            ellipse at 78% 30%,
-            rgba(223, 41, 73, 0.13),
-            transparent 40%
-        ),
-        radial-gradient(
-            ellipse at 50% 100%,
-            rgba(28, 40, 62, 0.35),
-            transparent 55%
-        ),
-        linear-gradient(
-            115deg,
-            #080b12 0%,
-            #10121c 55%,
-            #100b13 100%
-        );
-}
-
-/* SUBTLE CINEMATIC LIGHT */
-
-.hero::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-
-    background:
-        linear-gradient(
-            90deg,
-            transparent 50%,
-            rgba(223, 41, 73, 0.035) 100%
-        );
-
-    pointer-events: none;
-}
-
-/* SMOOTH FADE INTO MOVIE SECTION */
-
-.hero::after {
-    content: "";
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    height: 180px;
-    z-index: -1;
-
-    background: linear-gradient(
-        to bottom,
-        transparent,
-        #080b12
-    );
-
-    pointer-events: none;
-}
-
-/* HERO CONTENT */
-
-.hero-content {
-    position: relative;
-    z-index: 2;
-    max-width: 850px;
-}
-
-.hero small {
-    color: #df2949;
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 5px;
-}
-
-.hero h1 {
-    max-width: 850px;
-    font-size: clamp(44px, 5.5vw, 76px);
-    line-height: 1.08;
-    font-weight: 900;
-    letter-spacing: -2px;
-    margin: 22px 0;
-}
-
-.hero p {
-    max-width: 520px;
-    color: #b7bdca;
-    font-size: 16px;
-    line-height: 1.8;
-    margin-bottom: 30px;
-}
-
-.hero button {
-    padding: 15px 30px;
-    background: #df2949;
-    color: white;
-    border: none;
-    border-radius: 5px;
-    font-size: 14px;
-    font-weight: bold;
-    transition: 0.3s ease;
-}
-
-.hero button:hover {
-    background: #f04461;
-    transform: translateY(-3px);
-}
-
-/* MOBILE */
-
-@media (max-width: 700px) {
-
-    .hero {
-        min-height: 480px;
-        padding: 70px 6%;
-    }
-
-    .hero h1 {
-        font-size: 39px;
-        letter-spacing: -1px;
-    }
-
-    .hero p {
-        font-size: 14px;
-    }
-
-}
-
-    background:
-        linear-gradient(
-            90deg,
-            #080b12 0%,
-            rgba(8,11,18,0.95) 15%,
-            rgba(8,11,18,0.72) 40%,
-            rgba(8,11,18,0.15) 100%
-        ),
-        linear-gradient(
-            0deg,
-            #080b12 0%,
-            transparent 35%
-        );
-}
-
-.hero-content {
-    position: relative;
-    z-index: 2;
-    max-width: 620px;
-}
-
-.hero small {
-    color: #df2949;
-    font-size: 12px;
-    font-weight: bold;
-    letter-spacing: 5px;
-}
-
-.hero h1 {
-    font-size: clamp(42px, 5vw, 68px);
-    line-height: 1.08;
-    font-weight: 900;
-    margin: 22px 0;
-}
-
-.hero p {
-    max-width: 500px;
-    color: #d0d5dd;
-    font-size: 16px;
-    line-height: 1.8;
-    margin-bottom: 30px;
-}
-
-.hero button {
-    padding: 15px 30px;
-    background: #df2949;
-    border-radius: 4px;
-    font-size: 14px;
-}
-
-/* MOBILE */
-
-@media (max-width: 700px) {
-    .hero {
-        min-height: 480px;
-        padding: 70px 6%;
-    }
-
-    .hero::before {
-        background-position: 60% center;
-    }
-
-    .hero h1 {
-        font-size: 38px;
-    }
-
-    .hero p {
-        font-size: 14px;
-    }
-}
-
-
-/* MOBILE HERO DESIGN */
-
-@media (max-width: 700px) {
-
-  .hero {
-    min-height: 440px;
-    padding: 65px 6%;
-
-    background-position: center;
-  }
-
-  .hero h1 {
-    font-size: 36px;
-  }
-
-  .hero p {
-    font-size: 14px;
-  }
-
-}
-
+:root{--bg:#080b12;--panel:#101722;--card:#111a27;--red:#df2949;--white:#fff;--muted:#a5afbd;--line:#263244}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.site-header{height:76px;padding:0 5.5%;display:flex;align-items:center;gap:42px;position:sticky;top:0;z-index:50;background:rgba(8,11,18,.94);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.06)}
+.logo,.footer-logo{font-size:25px;font-weight:900;letter-spacing:2px;white-space:nowrap}
+.logo span,.footer-logo span{color:var(--red)}
+.main-nav{display:flex;align-items:center;gap:27px;flex:1}
+.main-nav a{font-size:13px;color:#b9c1cc;transition:color .2s}
+.main-nav a:hover,.main-nav a.active{color:#fff}
+.main-nav a.active{font-weight:700}
+.search-form{display:flex;align-items:center;background:#111925;border:1px solid #293447;border-radius:5px;overflow:hidden}
+.search-form input{width:180px;background:transparent;border:0;outline:0;color:#fff;padding:10px 12px;font-size:12px}
+.search-form input::placeholder{color:#8792a1}
+.search-form button{border:0;background:transparent;color:#fff;font-size:23px;padding:3px 11px;cursor:pointer}
+.hero{min-height:650px;position:relative;isolation:isolate;display:flex;align-items:center;padding:75px 7% 115px;overflow:hidden;background:radial-gradient(ellipse at 78% 28%,rgba(223,41,73,.19),transparent 37%),radial-gradient(ellipse at 65% 80%,rgba(39,54,79,.4),transparent 45%),linear-gradient(115deg,#080b12 0%,#10131d 55%,#160b14 100%)}
+.hero-art{position:absolute;inset:0;z-index:-3;background:radial-gradient(ellipse at 78% 45%,rgba(223,41,73,.15),transparent 24%),radial-gradient(ellipse at 85% 65%,rgba(87,42,62,.18),transparent 35%);opacity:.95}
+.hero-shade{position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,#080b12 0%,rgba(8,11,18,.94) 34%,rgba(8,11,18,.45) 72%,rgba(8,11,18,.2) 100%),linear-gradient(0deg,#080b12 0%,transparent 34%)}
+.hero-content{max-width:720px;position:relative;z-index:2}
+.eyebrow,.section-kicker{font-size:10px;letter-spacing:3.5px;font-weight:800;color:#f06a82;margin:0 0 24px}
+.live-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--red);margin-right:9px;box-shadow:0 0 12px var(--red)}
+.hero-kicker{font-size:11px;letter-spacing:4px;color:#c1c8d2;font-weight:700;margin:0 0 14px}
+.hero h1{font-size:clamp(46px,6.4vw,86px);line-height:.99;letter-spacing:-3px;margin:0 0 24px;font-weight:900}
+.hero h1 span{color:var(--red)}
+.hero-description{max-width:510px;color:#c0c7d1;font-size:16px;line-height:1.8;margin:0 0 30px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.button{display:inline-flex;align-items:center;gap:10px;padding:14px 21px;border-radius:4px;font-size:13px;font-weight:800;transition:transform .2s,background .2s}
+.button:hover{transform:translateY(-3px)}
+.button-primary{background:var(--red);color:#fff;box-shadow:0 8px 28px rgba(223,41,73,.2)}
+.button-primary:hover{background:#f04461}
+.button-secondary{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);color:#fff}
+.button-secondary:hover{background:rgba(255,255,255,.2)}
+.hero-note{margin:38px 0 0;font-size:10px;letter-spacing:2.5px;color:#8792a1;font-weight:700}
+.hero-bottom-fade{position:absolute;z-index:1;bottom:0;left:0;width:100%;height:190px;background:linear-gradient(0deg,var(--bg),transparent);pointer-events:none}
+.content-section{padding:20px 5.5% 32px;margin:0 auto;max-width:1600px}
+.section-heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:18px}
+.section-kicker{font-size:9px;margin:0 0 7px;color:#e65a74;letter-spacing:2.5px}
+.section-heading h2{font-size:23px;margin:0;font-weight:800;letter-spacing:-.4px}
+.view-all{font-size:12px;color:#aeb8c5;transition:color .2s}
+.view-all span{color:var(--red);font-size:17px;margin-left:5px}
+.view-all:hover{color:#fff}
+.movie-row{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(155px,1fr);grid-template-columns:repeat(5,minmax(0,1fr));gap:15px;overflow-x:auto;padding:3px 2px 16px;scrollbar-width:thin;scrollbar-color:#394354 transparent}
+.movie-card{min-width:0;background:var(--card);border:1px solid rgba(255,255,255,.06);border-radius:7px;overflow:hidden;transition:transform .25s,border-color .25s}
+.movie-card:hover{transform:translateY(-5px);border-color:rgba(223,41,73,.7)}
+.movie-card img{display:block;width:100%;aspect-ratio:2/3;object-fit:cover;background:#151e2b}
+.movie-card h3{font-size:13px;margin:11px 11px 5px}
+.movie-card p{font-size:11px;line-height:1.5;color:var(--muted);margin:0 11px 13px}
+.poster-placeholder{aspect-ratio:2/3;display:grid;place-items:center;font-size:55px;font-weight:900;color:rgba(255,255,255,.14);background:radial-gradient(circle at 70% 25%,rgba(223,41,73,.25),transparent 38%),linear-gradient(145deg,#1b2637,#0d111a)}
+.services-section{padding-top:22px;padding-bottom:65px}
+.services{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.service{background:linear-gradient(135deg,#151f2e,#101722);padding:19px 12px;border:1px solid #29374a;border-radius:6px;text-align:center;font-weight:800;font-size:12px;letter-spacing:1px;transition:.2s}
+.service:hover{border-color:var(--red);background:#202c40;transform:translateY(-2px)}
+footer{text-align:center;padding:32px 20px 38px;border-top:1px solid rgba(255,255,255,.07);color:#8792a1}
+.footer-logo{font-size:20px}
+footer p{font-size:10px;letter-spacing:3px;margin:12px 0 7px}
+footer small{font-size:11px}
+@media(max-width:900px){.site-header{gap:24px;padding:0 4%}.main-nav{gap:16px}.search-form input{width:130px}.hero{min-height:580px}.movie-row{grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-columns:190px}}
+@media(max-width:650px){.site-header{height:auto;min-height:70px;padding:13px 5%;display:flex;flex-wrap:wrap;gap:12px}.logo{font-size:22px}.main-nav{order:3;flex-basis:100%;overflow-x:auto;padding:5px 0 2px;gap:22px}.main-nav a{white-space:nowrap}.search-form{margin-left:auto}.search-form input{width:112px}.hero{min-height:530px;padding:70px 6% 105px}.hero h1{font-size:clamp(42px,11vw,62px);letter-spacing:-2px}.hero-description{font-size:14px;max-width:440px}.hero-kicker{font-size:9px;letter-spacing:2.5px}.content-section{padding:18px 5% 25px}.section-heading h2{font-size:20px}.movie-row{display:grid;grid-auto-flow:column;grid-auto-columns:42%;grid-template-columns:none;gap:12px}.services{grid-template-columns:repeat(2,minmax(0,1fr))}.service{padding:16px 8px;font-size:11px}}
+@media(max-width:380px){.search-form input{width:90px}.hero{min-height:490px}.hero h1{font-size:39px}.button{padding:12px 14px;font-size:12px}}
