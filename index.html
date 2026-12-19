@@ -1,64 +1,81 @@
-
 <!DOCTYPE html>
 <html lang="en">
-<head><link rel="stylesheet" href="style.css">
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>WOLF TV | Discover Your Next Favourite</title>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b12">
+  <title>WOLF TV | Discover Your Next Favourite</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
- <div class="logo">◈ WOLF<span>TV</span></div>
- <nav>
-  <a href="#">Home</a>
-  <a href="#movies">Movies</a>
-  <a href="#series">Series</a>
-  <a href="#services">Services</a>
- </nav>
-</header>
+  <header class="site-header">
+    <a class="logo" href="#" aria-label="WOLF TV home">◈ WOLF<span>TV</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="#">Home</a>
+      <a href="#movies">Movies</a>
+      <a href="#series">Series</a>
+      <a href="#services">Services</a>
+    </nav>
+    <form class="search-form" id="searchForm" role="search">
+      <input id="searchInput" type="search" placeholder="Search titles..." aria-label="Search movies">
+      <button type="submit" aria-label="Search">⌕</button>
+    </form>
+  </header>
 
-<section class="hero">
- <div class="hero-content">
-  <small>WELCOME TO WOLF TV</small>
-  <h1>YOUR NEXT<br><span style="color:#df2949">FAVOURITE STORY.</span></h1>
-  <p>Discover movies, explore series and find something amazing to watch. Your entertainment starts here.</p>
-  <button onclick="document.getElementById('movies').scrollIntoView({behavior:'smooth'})">
-   Explore Movies
-  </button>
- </div>
-</section>
+  <main>
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-art" aria-hidden="true"></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="live-dot"></span> WOLF TV ORIGINAL EXPERIENCE</p>
+        <p class="hero-kicker">YOUR NEXT GREAT WATCH STARTS HERE</p>
+        <h1 id="heroTitle">FIND YOUR<br><span>NEXT FAVOURITE.</span></h1>
+        <p class="hero-description">Discover unforgettable movies, explore your next binge-worthy series, and find something worth watching.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#movies"><span aria-hidden="true">▶</span> Explore Movies</a>
+          <a class="button button-secondary" href="#series"><span aria-hidden="true">＋</span> Explore Series</a>
+        </div>
+        <p class="hero-note">◈ &nbsp; YOUR CINEMA. YOUR WORLD.</p>
+      </div>
+      <div class="hero-bottom-fade" aria-hidden="true"></div>
+    </section>
 
-<main>
-<section class="section" id="movies">
- <h2>Trending Movies</h2>
- <div class="grid" id="movieGrid">
-  <div class="card"><span>🎬</span><h3>Discover Movies</h3><p>Connect TMDB to load titles.</p></div>
- </div>
-</section>
+    <section class="content-section" id="movies">
+      <div class="section-heading">
+        <div><p class="section-kicker">WHAT TO WATCH</p><h2>Trending Movies</h2></div>
+        <a href="#movies" class="view-all">Explore all <span>→</span></a>
+      </div>
+      <div class="movie-row" id="movieGrid" aria-live="polite">
+        <article class="movie-card skeleton-card"><div class="poster-placeholder">W</div><h3>Connect TMDB</h3><p>Add your API key to load live movie titles.</p></article>
+        <article class="movie-card skeleton-card"><div class="poster-placeholder">◈</div><h3>Discover Movies</h3><p>Your next favourite is waiting.</p></article>
+        <article class="movie-card skeleton-card"><div class="poster-placeholder">W</div><h3>Trending Now</h3><p>Popular picks will appear here.</p></article>
+      </div>
+    </section>
 
-<section class="section" id="series">
- <h2>Popular Series</h2>
- <div class="grid" id="seriesGrid">
-  <div class="card"><span>📺</span><h3>Discover Series</h3><p>Connect TMDB to load titles.</p></div>
- </div>
-</section>
+    <section class="content-section" id="series">
+      <div class="section-heading">
+        <div><p class="section-kicker">BINGE-WORTHY STORIES</p><h2>Popular Series</h2></div>
+        <a href="#series" class="view-all">Explore all <span>→</span></a>
+      </div>
+      <div class="movie-row" id="seriesGrid">
+        <article class="movie-card skeleton-card"><div class="poster-placeholder">W</div><h3>Connect TMDB</h3><p>Add your API key to load popular series.</p></article>
+        <article class="movie-card skeleton-card"><div class="poster-placeholder">◈</div><h3>Discover Series</h3><p>Find your next series obsession.</p></article>
+        <article class="movie-card skeleton-card"><div class="poster-placeholder">W</div><h3>Coming up next</h3><p>More stories are on the way.</p></article>
+      </div>
+    </section>
 
-<section class="section" id="services">
- <h2>Streaming Services</h2>
- <div class="services">
-  <div class="service">NETFLIX</div>
-  <div class="service">HBO MAX</div>
-  <div class="service">PRIME VIDEO</div>
-  <div class="service">DISNEY+</div>
-  <div class="service">PEACOCK</div>
-  <div class="service">APPLE TV</div>
-  <div class="service">PARAMOUNT+</div>
-  <div class="service">CRUNCHYROLL</div>
- </div>
-</section>
-</main>
+    <section class="content-section services-section" id="services">
+      <div class="section-heading"><div><p class="section-kicker">WHERE TO WATCH</p><h2>Streaming Services</h2></div></div>
+      <div class="services">
+        <div class="service">NETFLIX</div><div class="service">HBO MAX</div>
+        <div class="service">PRIME VIDEO</div><div class="service">DISNEY+</div>
+        <div class="service">PEACOCK</div><div class="service">APPLE TV</div>
+        <div class="service">PARAMOUNT+</div><div class="service">CRUNCHYROLL</div>
+      </div>
+    </section>
+  </main>
 
-<footer>◈ WOLF TV · YOUR CINEMA. YOUR WORLD.</footer>
- <script src="script.js"></script>
+  <footer><a class="footer-logo" href="#">◈ WOLF<span>TV</span></a><p>YOUR CINEMA. YOUR WORLD.</p><small>Discover your next favourite story.</small></footer>
+  <script src="script.js"></script>
 </body>
 </html>
